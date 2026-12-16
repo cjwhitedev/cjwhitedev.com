@@ -14,6 +14,7 @@ React and TypeScript, and documented in [Storybook](https://storybook.cjwhitedev
 | `npm run dev`       | Runs the site at http://localhost:3000          |
 | `npm run storybook` | Runs Storybook at http://localhost:6006         |
 | `npm test`          | Runs the story and accessibility tests          |
+| `npm run test:page` | Tests the built site. Run `build` first         |
 | `npm run lint`      | Lints TypeScript. Use `lint:css` for the styles |
 | `npm run typecheck` | Checks types                                    |
 | `npm run build`     | Builds the static site into `out`               |

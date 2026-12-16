@@ -19,5 +19,7 @@ jobs:
       - run: npm run lint
       - run: npm run lint:css
       - run: npm run typecheck
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - run: npm test
+      - run: npm run build
+      - run: npm run test:page
