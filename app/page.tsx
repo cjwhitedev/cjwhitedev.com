@@ -24,23 +24,19 @@ export const metadata: Metadata = {
 const Home = () => {
   return (
     <>
+      <Anchor href="#main" className="engine-skip-link">
+        Skip to content
+      </Anchor>
       <Header title={NAME} tagline={TAGLINE} links={links("header")} />
-      <main>
+      <main id="main">
         <Hero {...hero} />
 
         <section id="hire">
-          <Layout padding="large" paddingBottom="none">
-            <LayoutItem>
+          <Layout layout="halves-from-small" gap="large" padding="large">
+            <LayoutItem fullWidth>
               <p className="engine-eyebrow">Open to work</p>
               <h2>Work with me</h2>
             </LayoutItem>
-          </Layout>
-          <Layout
-            layout="halves-from-small"
-            gap="large"
-            padding="large"
-            paddingTop="none"
-          >
             <LayoutItem>
               <h3>Principal or lead-level roles</h3>
               <p>
@@ -61,18 +57,11 @@ const Home = () => {
         </section>
 
         <section id="work">
-          <Layout padding="large" paddingBottom="none">
-            <LayoutItem>
+          <Layout layout="halves-from-small" gap="large" padding="large">
+            <LayoutItem fullWidth>
               <p className="engine-eyebrow">Portfolio</p>
               <h2>Selected work</h2>
             </LayoutItem>
-          </Layout>
-          <Layout
-            layout="halves-from-small"
-            gap="large"
-            padding="large"
-            paddingTop="none"
-          >
             <Card
               eyebrow="Pegasystems, 2020 to 2026"
               title="Bolt Design System"

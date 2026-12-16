@@ -25,15 +25,13 @@ export const SmallScreen: Story = {
   args: Default.args,
   globals: { viewport: { value: "mobile1" } },
   play: async ({ canvasElement }) => {
-    const toggle = within(canvasElement).queryByRole("button", {
-      name: "Menu",
-    });
-    // Hidden when the viewport is wide enough to show the links
-    if (!toggle) return;
+    const canvas = within(canvasElement);
+    const toggle = canvas.getByRole("button", { name: "Menu" });
+    const link = canvas.getByText("Hire me");
+
+    await expect(link).not.toBeVisible();
     await userEvent.click(toggle);
     await expect(toggle).toHaveAttribute("aria-expanded", "true");
-    await expect(
-      within(canvasElement).getByRole("link", { name: "Hire me" }),
-    ).toBeVisible();
+    await expect(link).toBeVisible();
   },
 };

@@ -25,7 +25,6 @@
   --space-md: 1rem;
   --space-lg: 1.5rem;
   --space-xl: 3rem;
-  --space-2xl: 4.5rem;
 
   /* type scale */
   --text-xs: 0.75rem;
@@ -52,23 +51,6 @@
   --stroke: 3px;
 
   --focus-offset: var(--stroke);
-
-  --duration: 0.2s;
-  --easing: ease-in-out;
-
-  --reveal-distance: var(--space-xl);
-  --reveal-duration: calc(var(--duration) * 3);
-  --reveal-range: entry 0% entry 40%;
-
-  --parallax-subtle: var(--space-md);
-  --parallax-medium: var(--space-xl);
-  --parallax-strong: var(--space-2xl);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  :root {
-    --duration: 0s;
-  }
 }
 
 /* Color roles, each with a light and a dark value. Repeated on the mode classes

@@ -1,6 +1,4 @@
 import { Anchor } from "@/EngineDS/Atoms/Anchor/Anchor";
-import { joinClasses } from "@/EngineDS/_Foundations/classes";
-import { revealClass } from "@/EngineDS/_Foundations/motion/motion";
 import "./card.css";
 
 export type CardProps = {
@@ -9,7 +7,6 @@ export type CardProps = {
   children: React.ReactNode;
   href: string;
   linkLabel: string;
-  animate?: boolean;
 };
 
 export const Card = ({
@@ -18,10 +15,9 @@ export const Card = ({
   children,
   href,
   linkLabel,
-  animate = true,
 }: CardProps) => {
   return (
-    <div className={joinClasses("engine-card", revealClass(animate))}>
+    <div className="engine-card">
       <div className="engine-card__header">
         {eyebrow && (
           <p className="engine-eyebrow engine-eyebrow--small">{eyebrow}</p>

@@ -16,13 +16,15 @@
   }
 
   .engine-footer__list {
-    --anchor-color: currentcolor;
-
     columns: 2;
     margin: 0 0 var(--space-lg);
     padding: 0;
     list-style: none;
     font-weight: var(--weight-bold);
+
+    a {
+      color: inherit;
+    }
   }
 
   .engine-footer__palette {

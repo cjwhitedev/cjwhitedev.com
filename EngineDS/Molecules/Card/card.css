@@ -29,8 +29,7 @@
 
   /* Links line up across a row of cards */
   .engine-card__link {
-    --anchor-color: currentcolor;
-
+    color: inherit;
     margin-block-start: auto;
     font-weight: var(--weight-bold);
   }

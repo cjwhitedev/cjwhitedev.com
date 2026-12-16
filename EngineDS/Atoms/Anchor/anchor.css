@@ -1,6 +1,7 @@
 @layer components {
-  .engine-anchor {
-    color: var(--anchor-color, var(--primary));
+  /* No specificity, so any component can restyle its links */
+  :where(.engine-anchor) {
+    color: var(--primary);
     text-decoration-color: inherit;
     text-decoration-thickness: 0.12rem;
 
@@ -21,8 +22,7 @@
   }
 
   .engine-anchor--reversed-underline {
-    --anchor-color: currentcolor;
-
+    color: inherit;
     text-decoration: none;
 
     @media (hover: hover) and (pointer: fine) {

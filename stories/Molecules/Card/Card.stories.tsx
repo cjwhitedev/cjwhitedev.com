@@ -9,11 +9,6 @@ const meta = {
     layout: "centered",
   },
   argTypes: {
-    animate: {
-      control: "boolean",
-      description: "Turns the reveal on scroll on or off.",
-      table: { defaultValue: { summary: "true" } },
-    },
     eyebrow: {
       description: "Small label above the title.",
     },

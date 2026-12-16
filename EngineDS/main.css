@@ -2,7 +2,6 @@
 
 @import "./_vars.css" layer(tokens);
 @import "./_Foundations/typography.css" layer(base);
-@import "./_Foundations/motion/motion.css" layer(components);
 
 @layer base {
   html,
@@ -21,5 +20,18 @@
     margin: 0;
     background-color: var(--bg);
     color: var(--fg);
+  }
+}
+
+@layer components {
+  .engine-skip-link {
+    position: absolute;
+    inset: var(--space-sm) auto auto var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background-color: var(--bg);
+
+    &:not(:focus) {
+      clip-path: inset(50%);
+    }
   }
 }

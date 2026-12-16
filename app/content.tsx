@@ -32,7 +32,7 @@ export const hero: HeroProps = {
         {DESCRIPTION} Most recently spent six years working as part of a team on
         Bolt, the design system behind pega.com.
       </p>
-      <Button label="Contact me" href="#contact" animate={false} />
+      <Button label="Contact me" href="#contact" />
     </>
   ),
 };

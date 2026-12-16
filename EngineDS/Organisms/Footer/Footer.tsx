@@ -15,11 +15,11 @@ export const Footer = ({ title, tagline, links }: FooterProps) => {
         <hr className="engine-footer__rule" />
       </Layout>
       <Layout layout="halves-from-small" gap="large" padding="large">
-        <LayoutItem animate={false}>
+        <LayoutItem>
           <p className="engine-footer__title">{title}</p>
           <p className="engine-tagline">{tagline}</p>
         </LayoutItem>
-        <LayoutItem animate={false}>
+        <LayoutItem>
           <ul className="engine-footer__list">
             {links.map((link) => (
               <li key={link.id}>

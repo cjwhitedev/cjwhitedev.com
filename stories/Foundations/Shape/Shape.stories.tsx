@@ -12,7 +12,7 @@ const Shape = () => (
     />
     <h2>Stroke</h2>
     <TokenTable
-      tokens={tokensMatching("stroke")}
+      tokens={tokensMatching("stroke|focus-offset")}
       preview={(name) => (
         <span
           className="fnd-box"

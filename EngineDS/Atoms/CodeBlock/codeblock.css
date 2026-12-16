@@ -1,18 +1,9 @@
 @layer components {
   .engine-codeblock {
-    width: 100%;
-    overflow-y: auto;
-    display: flex;
-  }
-
-  .engine-codeblock__pre {
-    background-color: var(--surface);
-    color: var(--fg);
+    margin: 0;
     padding: var(--space-md);
     border-radius: var(--radius);
-    font-family: monospace;
-    width: calc(100% - var(--space-xl));
-    margin: 0;
-    display: inline-table;
+    background-color: var(--surface);
+    overflow-x: auto;
   }
 }

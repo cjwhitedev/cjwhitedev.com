@@ -1,11 +1,13 @@
 .fnd-table {
   width: 100%;
+  margin-block-end: 1rem;
   border-collapse: collapse;
   font-size: 0.875rem;
 
   th,
   td {
     padding: 0.5rem 0.75rem;
+    font-family: var(--font-body);
     text-align: start;
     vertical-align: middle;
     border-bottom: var(--stroke) solid currentcolor;
@@ -41,6 +43,7 @@
 
 .fnd-swatch {
   display: grid;
+  align-content: start;
   gap: 0.25rem;
   font-size: 0.75rem;
 
@@ -49,6 +52,10 @@
     height: 3rem;
     border-radius: var(--radius);
     border: var(--stroke) solid currentcolor;
+  }
+
+  code {
+    overflow-wrap: anywhere;
   }
 }
 
@@ -59,21 +66,4 @@
   height: 4rem;
   background-color: var(--bg);
   border: var(--stroke) solid currentcolor;
-}
-
-.fnd-table {
-  margin-block-end: 1rem;
-
-  th,
-  td {
-    font-family: var(--font-body);
-  }
-}
-
-.fnd-swatch {
-  align-content: start;
-
-  code {
-    overflow-wrap: anywhere;
-  }
 }

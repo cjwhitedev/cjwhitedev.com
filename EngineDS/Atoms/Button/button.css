@@ -1,6 +1,5 @@
 @layer components {
-  .engine-button,
-  .engine-button.engine-anchor {
+  .engine-button {
     display: inline-block;
     cursor: pointer;
     border: var(--stroke) solid var(--button-color, var(--primary));
