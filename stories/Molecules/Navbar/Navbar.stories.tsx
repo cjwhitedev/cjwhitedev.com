@@ -22,7 +22,13 @@ export const Default: Story = {
 };
 
 export const SmallScreen: Story = {
-  args: Default.args,
+  args: {
+    // Following a link would navigate away from the story
+    links: links("navbar").map((link) => ({
+      ...link,
+      onClick: (event) => event.preventDefault(),
+    })),
+  },
   globals: { viewport: { value: "mobile1" } },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
@@ -33,5 +39,8 @@ export const SmallScreen: Story = {
     await userEvent.click(toggle);
     await expect(toggle).toHaveAttribute("aria-expanded", "true");
     await expect(link).toBeVisible();
+    await userEvent.click(link);
+    await expect(toggle).toHaveAttribute("aria-expanded", "false");
+    await expect(link).not.toBeVisible();
   },
 };

@@ -26,7 +26,13 @@ export const Navbar = ({ links }: NavbarProps) => {
       <ul id={listId} className="engine-navbar__list">
         {links.map((link) => (
           <li key={link.id}>
-            <Anchor {...link} />
+            <Anchor
+              {...link}
+              onClick={(event) => {
+                link.onClick?.(event);
+                setIsOpen(false);
+              }}
+            />
           </li>
         ))}
       </ul>
