@@ -14,7 +14,7 @@ const meta = {
         "Used to change the button's appearance based on importance.",
     },
     size: {
-      description: "will change the size of the button.",
+      description: "Changes the size of the button.",
     },
     label: {
       control: "text",
@@ -25,7 +25,7 @@ const meta = {
         "Used to pass a function to be fired on interaction with the button.",
     },
     href: {
-      description: "Converts button to a stlyed link.",
+      description: "Converts the button to a styled link.",
     },
   },
 } satisfies Meta<typeof Button>;
