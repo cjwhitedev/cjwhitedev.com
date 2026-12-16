@@ -1,57 +1,35 @@
-import Image from "next/image";
 import { Anchor } from "@/EngineDS/Atoms/Anchor/Anchor";
-import {
-  themeClass,
-  type EngineTheme,
-  type RelativeTheme,
-} from "@/EngineDS/_Foundations/themes";
-import { joinClasses } from "@/EngineDS/_Foundations/classes";
-import { revealClass } from "@/EngineDS/_Foundations/motion/motion";
 import "./card.css";
 
-type CardBaseProps = {
+export type CardProps = {
+  eyebrow?: string;
+  title: string;
   children: React.ReactNode;
-  teasersrc: string;
-  teaseralt: string;
-  theme?: EngineTheme | RelativeTheme;
-  animate?: boolean;
+  href: string;
+  linkLabel: string;
 };
 
-type CardLinkProps =
-  | { href?: undefined; linkLabel?: undefined }
-  | { href: string; linkLabel: string };
-
-export type CardProps = CardBaseProps & CardLinkProps;
-
 export const Card = ({
+  eyebrow,
+  title,
   children,
-  teasersrc,
-  teaseralt,
-  theme = "contrast",
-  animate = true,
   href,
   linkLabel,
 }: CardProps) => {
   return (
-    <div
-      className={joinClasses(
-        "engine-card",
-        themeClass(theme),
-        href && "engine-card--linked",
-        revealClass(animate),
-      )}
-    >
-      <div className="engine-card__teaser">
-        <Image src={teasersrc} alt={teaseralt} width={380} height={285} />
+    <div className="engine-card">
+      <div className="engine-card__header">
+        {eyebrow && (
+          <p className="engine-eyebrow engine-eyebrow--small">{eyebrow}</p>
+        )}
+        <h3 className="engine-card__title">{title}</h3>
       </div>
-      <div className="engine-card__content">{children}</div>
-      {href && (
-        <Anchor
-          href={href}
-          className="engine-card__link"
-          aria-label={linkLabel}
-        />
-      )}
+      <div className="engine-card__content">
+        {children}
+        <Anchor href={href} className="engine-card__link">
+          {linkLabel}
+        </Anchor>
+      </div>
     </div>
   );
 };

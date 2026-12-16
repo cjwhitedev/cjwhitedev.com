@@ -11,6 +11,11 @@ function TypographySamples() {
       <h5>Heading level five</h5>
       <h6>Heading level six</h6>
 
+      <h2>Supporting styles</h2>
+      <p className="engine-eyebrow">Eyebrow</p>
+      <p className="engine-eyebrow engine-eyebrow--small">Small eyebrow</p>
+      <p className="engine-tagline">A tagline in the accent typeface.</p>
+
       <h2>Body text</h2>
       <p>
         Paragraphs use the body typeface, readable line spacing, and a

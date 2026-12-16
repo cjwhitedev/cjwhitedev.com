@@ -1,0 +1,52 @@
+@layer components {
+  .engine-hero {
+    box-sizing: border-box;
+    display: grid;
+    width: calc(100% - var(--space-md) * 2);
+    max-width: var(--max-width-wide);
+    margin: var(--space-md) auto;
+    border: var(--stroke) solid currentcolor;
+    border-radius: var(--radius-lg);
+    background-color: var(--surface);
+    overflow: hidden;
+
+    @media (--sm) {
+      grid-template-columns: 1fr auto;
+      padding-inline: calc(var(--space-xl) - var(--stroke));
+      gap: var(--space-xl);
+    }
+  }
+
+  .engine-hero__content {
+    padding: var(--space-lg) var(--space-md);
+
+    @media (--sm) {
+      align-self: center;
+      padding: var(--space-xl) 0;
+    }
+  }
+
+  /* Only shown at whole multiples of its size: any other scale distorts the dots */
+  .engine-hero__image {
+    place-self: end center;
+    margin-block-start: var(--space-xl);
+    image-rendering: pixelated;
+    mix-blend-mode: multiply;
+    filter: opacity(90%);
+
+    @media (--md) {
+      width: 630px;
+      height: 630px;
+    }
+
+    .engine--mode-dark & {
+      mix-blend-mode: lighten;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(.engine--mode-light) & {
+        mix-blend-mode: lighten;
+      }
+    }
+  }
+}

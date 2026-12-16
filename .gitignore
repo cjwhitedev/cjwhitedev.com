@@ -7,3 +7,4 @@ storybook-static
 .eslintcache
 tsconfig.tsbuildinfo
 out
+test-results

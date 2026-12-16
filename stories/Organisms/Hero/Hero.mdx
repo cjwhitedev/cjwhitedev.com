@@ -1,0 +1,19 @@
+import { Canvas, Meta, Controls } from "@storybook/addon-docs/blocks";
+import * as HeroStories from "./Hero.stories";
+
+<Meta of={HeroStories} name="Docs" />
+
+# Hero
+
+The introduction at the top of a page. It is wider than the rest of the content,
+and the image moves below the text on small screens.
+
+<Controls />
+
+## Default Hero
+
+<Canvas of={HeroStories.Default} />
+
+## Dark Mode
+
+<Canvas of={HeroStories.DarkMode} />

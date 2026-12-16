@@ -9,11 +9,6 @@ const meta = {
     layout: "fullscreen",
   },
   argTypes: {
-    animate: {
-      control: "boolean",
-      description: "Turns the reveal on scroll on or off.",
-      table: { defaultValue: { summary: "true" } },
-    },
     text: {
       control: "text",
       description: "The label displayed above the links.",
@@ -90,23 +85,6 @@ export const Alignments: Story = {
         <Layout key={align}>
           <LayoutItem>
             <Share {...args} align={align} text={align} />
-          </LayoutItem>
-        </Layout>
-      ))}
-    </>
-  ),
-};
-
-const themes = ["white", "light", "dark", "dark-sec", "dark-ter"] as const;
-
-export const Themes: Story = {
-  args: Default.args,
-  render: (args) => (
-    <>
-      {themes.map((theme) => (
-        <Layout key={theme} theme={theme}>
-          <LayoutItem>
-            <Share {...args} text={theme} />
           </LayoutItem>
         </Layout>
       ))}
