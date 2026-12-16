@@ -85,7 +85,7 @@ const Home = () => {
         >
           <LayoutItem>
             <p>
-              Principal-level front-end developer with 15+ years of experience
+              Principal-level front-end developer with 10+ years of experience
               building accessible, component-driven websites. Spent six years on
               the design system behind pega.com, owning its documentation across
               Twig and React versions, reviewing contributions from teams across
