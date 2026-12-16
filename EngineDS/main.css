@@ -4,15 +4,14 @@
 @import "./_Foundations/typography.css" layer(base);
 
 @layer base {
-  html,
-  body {
-    max-width: 100vw;
-  }
-
   /* Spacing, type and sizes are rem-based, so this scales them all */
   html {
     @media (--md) {
       font-size: 125%;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      scroll-behavior: smooth;
     }
   }
 

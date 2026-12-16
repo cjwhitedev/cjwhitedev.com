@@ -4,27 +4,20 @@ import {
 } from "@/EngineDS/_Foundations/classes";
 import "./layout.css";
 
-export const LAYOUT_OPTIONS = [
-  "full",
-  "halves",
-  "halves-from-small",
-  "thirds",
-  "thirds-from-small",
-  "fourths",
-  "fourths-from-small",
-  "fourths-from-medium",
-  "three-tiles",
-] as const;
-
-export type LayoutOption = (typeof LAYOUT_OPTIONS)[number];
+type LayoutOption =
+  | "full"
+  | "halves"
+  | "halves-from-small"
+  | "thirds"
+  | "thirds-from-small"
+  | "fourths-from-medium"
+  | "three-tiles";
 
 export interface LayoutProps {
   children: React.ReactNode;
   layout?: LayoutOption | LayoutOption[];
-  gap?: "none" | "small" | "medium" | "large";
+  gap?: "none" | "medium" | "large";
   padding?: "none" | "small" | "medium" | "large";
-  paddingTop?: "inherit" | "none";
-  paddingBottom?: "inherit" | "none";
   align?: "start" | "center" | "end";
   valign?: "start" | "center" | "end";
 }
@@ -33,8 +26,6 @@ const DEFAULTS = {
   layout: "full",
   gap: "medium",
   padding: "medium",
-  paddingTop: "inherit",
-  paddingBottom: "inherit",
   align: "start",
   valign: "start",
 } as const;
@@ -44,8 +35,6 @@ export const Layout = ({
   layout = DEFAULTS.layout,
   gap = DEFAULTS.gap,
   padding = DEFAULTS.padding,
-  paddingTop = DEFAULTS.paddingTop,
-  paddingBottom = DEFAULTS.paddingBottom,
   align = DEFAULTS.align,
   valign = DEFAULTS.valign,
 }: LayoutProps) => {
@@ -55,12 +44,6 @@ export const Layout = ({
     "engine-layout",
     nonDefaultModifier("engine-layout--g-", gap, DEFAULTS.gap),
     nonDefaultModifier("engine-layout--p-", padding, DEFAULTS.padding),
-    nonDefaultModifier("engine-layout--pt-", paddingTop, DEFAULTS.paddingTop),
-    nonDefaultModifier(
-      "engine-layout--pb-",
-      paddingBottom,
-      DEFAULTS.paddingBottom,
-    ),
     nonDefaultModifier("engine-layout--a-", align, DEFAULTS.align),
     nonDefaultModifier("engine-layout--v-", valign, DEFAULTS.valign),
     ...layouts.map((l) =>

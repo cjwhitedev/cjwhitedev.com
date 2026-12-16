@@ -32,7 +32,6 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@vitest/browser-playwright": "^4",
-    "@vitest/coverage-v8": "^4",
     "eslint": "^9",
     "eslint-config-next": "16.5.2",
     "eslint-plugin-storybook": "^10.6.3",

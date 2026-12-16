@@ -19,11 +19,6 @@
     gap: 0;
   }
 
-  .engine-layout--g-small {
-    gap: var(--space-xs);
-    row-gap: 0;
-  }
-
   .engine-layout--g-large {
     gap: var(--space-lg) var(--space-xl);
   }
@@ -38,14 +33,6 @@
 
   .engine-layout--p-large {
     padding: var(--space-xl) 0;
-  }
-
-  .engine-layout--pt-none {
-    padding-top: 0;
-  }
-
-  .engine-layout--pb-none {
-    padding-bottom: 0;
   }
 
   .engine-layout--l-halves {
@@ -65,16 +52,6 @@
   .engine-layout--l-thirds-from-small {
     @media (--sm) {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
-  .engine-layout--l-fourths {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .engine-layout--l-fourths-from-small {
-    @media (--sm) {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 
