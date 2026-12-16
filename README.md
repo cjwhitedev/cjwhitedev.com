@@ -19,12 +19,3 @@ React and TypeScript, and documented in [Storybook](https://storybook.cjwhitedev
 | `npm run build`     | Builds the static site into `out`               |
 
 Pull requests run lint, types and tests. Pushing to `main` runs them again, then deploys the site and Storybook if they pass.
-
-## TODO
-
-- [ ] form controls: input, textarea, checkbox, radio, select
-- [ ] add error color when forms need it
-- [ ] disclosure: accordion, tabs
-- [ ] overlays: dialog, tooltip
-- [ ] navigation: breadcrumbs, pagination
-- [ ] content: table
