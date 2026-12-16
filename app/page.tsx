@@ -22,7 +22,6 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     type: "website",
     url: "/",
-    images: [{ url: "/media/placeholder.jpg", alt: NAME }],
   },
 };
 
