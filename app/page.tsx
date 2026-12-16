@@ -31,31 +31,6 @@ const Home = () => {
       <main id="main">
         <Hero {...hero} />
 
-        <section id="hire">
-          <Layout layout="halves-from-small" gap="large" padding="large">
-            <LayoutItem fullWidth>
-              <p className="engine-eyebrow">Open to work</p>
-              <h2>Work with me</h2>
-            </LayoutItem>
-            <LayoutItem>
-              <h3>Principal or lead-level roles</h3>
-              <p>
-                I am looking for full-time employment as a frontend developer,
-                either remote or hybrid in the Greater Boston area.
-              </p>
-              <Button label="View my resume" href={RESUME} />
-            </LayoutItem>
-            <LayoutItem>
-              <h3>Web development services</h3>
-              <p>
-                Need a website for your small business? I take on select
-                freelance projects.
-              </p>
-              <Button label="Contact me" href="#contact" />
-            </LayoutItem>
-          </Layout>
-        </section>
-
         <section id="work">
           <Layout layout="halves-from-small" gap="large" padding="large">
             <LayoutItem fullWidth>
@@ -86,6 +61,31 @@ const Home = () => {
                 and TypeScript, and documented and tested in Storybook.
               </p>
             </Card>
+          </Layout>
+        </section>
+
+        <section id="hire">
+          <Layout layout="halves-from-small" gap="large" padding="large">
+            <LayoutItem fullWidth>
+              <p className="engine-eyebrow">Open to work</p>
+              <h2>Work with me</h2>
+            </LayoutItem>
+            <LayoutItem>
+              <h3>Principal, lead, or senior-level roles</h3>
+              <p>
+                I am looking for full-time employment as a frontend developer,
+                either remote or hybrid in the Greater Boston area.
+              </p>
+              <Button label="View my resume" href={RESUME} />
+            </LayoutItem>
+            <LayoutItem>
+              <h3>Web development services</h3>
+              <p>
+                Need a website for your small business? I take on select
+                freelance projects.
+              </p>
+              <Button label="Contact me" href="#contact" />
+            </LayoutItem>
           </Layout>
         </section>
 

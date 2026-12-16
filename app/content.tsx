@@ -11,8 +11,8 @@ export const DESCRIPTION =
 export const RESUME = "/media/CWhite_Resume.pdf";
 
 export const links = (suffix: string) => [
-  { id: `hire-${suffix}`, children: "Hire me", href: "#hire" },
   { id: `work-${suffix}`, children: "My work", href: "#work" },
+  { id: `hire-${suffix}`, children: "Hire me", href: "#hire" },
   { id: `contact-${suffix}`, children: "Contact", href: "#contact" },
   { id: `resume-${suffix}`, children: "Resume", href: RESUME },
 ];
