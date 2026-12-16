@@ -49,6 +49,24 @@ test("navigates to a section and closes the mobile menu", async ({
   if (isMobile) await expect(link).toBeHidden();
 });
 
+test("shows links in a row when the screen widens with the menu open", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto("/");
+  const nav = page.getByRole("navigation", { name: "Main" });
+  await nav.getByRole("button", { name: "Menu" }).click();
+  await page.setViewportSize({ width: 844, height: 390 });
+
+  const tops = await nav
+    .getByRole("link")
+    .evaluateAll((links) =>
+      links.map((link) => link.getBoundingClientRect().top),
+    );
+  expect(tops.length).toBeGreaterThan(1);
+  expect(new Set(tops).size).toBe(1);
+});
+
 test("links to sections and a resume that exist", async ({ page, request }) => {
   await page.goto("/");
 

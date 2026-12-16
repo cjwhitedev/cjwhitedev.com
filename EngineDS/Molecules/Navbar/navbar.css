@@ -29,7 +29,8 @@
     padding: 0;
     list-style: none;
 
-    .engine-navbar__toggle[aria-expanded="true"] + & {
+    /* No added specificity, so the row below wins on wider screens */
+    :where(.engine-navbar__toggle[aria-expanded="true"]) + & {
       display: block;
     }
 
