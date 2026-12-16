@@ -18,7 +18,7 @@ React and TypeScript, and documented in [Storybook](https://storybook.cjwhitedev
 | `npm run typecheck` | Checks types                                    |
 | `npm run build`     | Builds the static site into `out`               |
 
-Pushing to `main` deploys the site and Storybook.
+Pull requests run lint, types and tests. Pushing to `main` runs them again, then deploys the site and Storybook if they pass.
 
 ## TODO
 
@@ -28,4 +28,3 @@ Pushing to `main` deploys the site and Storybook.
 - [ ] overlays: dialog, tooltip
 - [ ] navigation: breadcrumbs, pagination
 - [ ] content: table
-- [ ] run lint, types and tests before deploying
