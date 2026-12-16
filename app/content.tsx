@@ -22,8 +22,7 @@ export const hero: HeroProps = {
   title:
     "Accessible, well-built websites, from single pages to full design systems.",
   image: {
-    small: "/media/portrait-small.png",
-    large: "/media/portrait-large.png",
+    src: "/media/portrait.png",
     alt: "CJ White, smiling, in a dark button-up shirt",
   },
   children: (

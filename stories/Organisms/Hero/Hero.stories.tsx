@@ -18,8 +18,7 @@ const meta = {
       description: "The content displayed below the title.",
     },
     image: {
-      description:
-        "Two sizes of a dithered image, 315px and 630px square, and its alt text.",
+      description: "A dithered image, 315px square, and its alt text.",
     },
   },
 } satisfies Meta<typeof Hero>;

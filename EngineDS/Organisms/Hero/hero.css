@@ -26,17 +26,18 @@
     }
   }
 
-  .engine-hero__picture {
-    place-self: end center;
-    padding-block-start: var(--space-xl);
-  }
-
-  /* Never resized: scaling a dithered image creates moire patterns */
+  /* Only shown at whole multiples of its size: any other scale distorts the dots */
   .engine-hero__image {
-    display: block;
+    place-self: end center;
+    margin-block-start: var(--space-xl);
     image-rendering: pixelated;
     mix-blend-mode: multiply;
     filter: opacity(90%);
+
+    @media (--md) {
+      width: 630px;
+      height: 630px;
+    }
 
     .engine--mode-dark & {
       mix-blend-mode: lighten;
