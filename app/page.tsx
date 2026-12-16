@@ -41,15 +41,15 @@ const Home = () => {
               <h3>Principal or lead-level roles</h3>
               <p>
                 I am looking for full-time employment as a frontend developer,
-                remote or hybrid, in the Greater Boston area.
+                either remote or hybrid in the Greater Boston area.
               </p>
-              <Button label="Download my resume" href={RESUME} />
+              <Button label="View my resume" href={RESUME} />
             </LayoutItem>
             <LayoutItem>
               <h3>Web development services</h3>
               <p>
-                Are you a small business in need of a web presence? I am
-                available for select freelance opportunities.
+                Need a website for your small business? I take on select
+                freelance projects.
               </p>
               <Button label="Contact me" href="#contact" />
             </LayoutItem>
@@ -71,8 +71,8 @@ const Home = () => {
               <p>
                 The design system behind pega.com and several related Pega
                 sites. I owned its documentation across roughly 64 components in
-                Twig and React, wrote and reviewed components, and held
-                contributions to its accessibility and code standards.
+                Twig and React, wrote components, and reviewed contributions for
+                accessibility and code standards.
               </p>
             </Card>
             <Card

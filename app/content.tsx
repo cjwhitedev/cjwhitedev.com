@@ -18,7 +18,7 @@ export const links = (suffix: string) => [
 ];
 
 export const hero: HeroProps = {
-  eyebrow: "Frontend developer",
+  eyebrow: "Principal frontend developer",
   title:
     "Accessible, well-built websites, from single pages to full design systems.",
   image: {
@@ -28,8 +28,9 @@ export const hero: HeroProps = {
   children: (
     <>
       <p>
-        {DESCRIPTION} Most recently spent six years working as part of a team on
-        Bolt, the design system behind pega.com.
+        I’m a principal-level frontend developer with 10+ years of experience
+        building accessible, component-driven websites. I spent the last six
+        years on the team behind Bolt, the design system for pega.com.
       </p>
       <Button label="Contact me" href="#contact" />
     </>
