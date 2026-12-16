@@ -1,9 +1,13 @@
 import { withThemeByClassName } from "@storybook/addon-themes";
 import type { Preview } from "@storybook/nextjs-vite";
+import { create } from "storybook/theming";
 
+import { fontClasses } from "@/EngineDS/_Foundations/fonts";
 import { RevealFallback } from "@/EngineDS/_Foundations/motion/RevealFallback";
 import "@/EngineDS/main.css";
 import "./preview.css";
+
+document.documentElement.classList.add(...fontClasses.split(" "));
 
 const preview: Preview = {
   decorators: [
@@ -20,6 +24,10 @@ const preview: Preview = {
   ],
 
   parameters: {
+    docs: {
+      theme: create({ base: "light", fontBase: "var(--font-body)" }),
+    },
+
     controls: {
       matchers: {
         color: /(background|color)$/i,

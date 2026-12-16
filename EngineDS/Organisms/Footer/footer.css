@@ -16,6 +16,8 @@
   }
 
   .engine-footer__list {
+    --anchor-color: currentcolor;
+
     columns: 2;
     margin: 0 0 var(--space-lg);
     padding: 0;

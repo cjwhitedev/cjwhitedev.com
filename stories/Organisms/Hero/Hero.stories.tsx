@@ -1,12 +1,14 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { Button } from "@/EngineDS/Atoms/Button/Button";
 import { Hero } from "@/EngineDS/Organisms/Hero/Hero";
+import { hero } from "@/app/content";
 
 const meta = {
   title: "Engine DS/Organisms/Hero",
   component: Hero,
   parameters: {
     layout: "fullscreen",
+    // Framed, so each example keeps its own color scheme and breakpoints
+    docs: { story: { inline: false, height: "480px" } },
   },
   argTypes: {
     eyebrow: { description: "Small label above the title." },
@@ -25,23 +27,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = {
-  args: {
-    eyebrow: "Frontend developer",
-    title: "Accessible, well-built websites.",
-    children: (
-      <>
-        <p>A short introduction goes here.</p>
-        <Button label="Contact me" href="/" animate={false} />
-      </>
-    ),
-    image: {
-      small: "/media/portrait-small.png",
-      large: "/media/portrait-large.png",
-      alt: "CJ White, smiling, in a dark button-up shirt",
-    },
-  },
-};
+export const Default: Story = { args: hero };
 
 export const DarkMode: Story = {
   ...Default,

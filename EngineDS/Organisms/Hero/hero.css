@@ -39,14 +39,12 @@
     filter: opacity(90%);
 
     .engine--mode-dark & {
-      mix-blend-mode: difference;
-      filter: sepia() saturate(200%);
+      mix-blend-mode: lighten;
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not(.engine--mode-light) & {
-        mix-blend-mode: difference;
-        filter: sepia() saturate(200%);
+        mix-blend-mode: lighten;
       }
     }
   }

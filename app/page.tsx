@@ -6,13 +6,9 @@ import { Card } from "@/EngineDS/Molecules/Card/Card";
 import { Footer } from "@/EngineDS/Organisms/Footer/Footer";
 import { Header } from "@/EngineDS/Organisms/Header/Header";
 import { Hero } from "@/EngineDS/Organisms/Hero/Hero";
+import { DESCRIPTION, NAME, RESUME, TAGLINE, hero, links } from "./content";
 
-const NAME = "CJ White";
-const TAGLINE =
-  "Design systems, accessible components, and the docs that hold them together.";
 const TITLE = "CJ White | Principal Frontend Developer";
-const DESCRIPTION =
-  "Principal-level frontend developer with 10+ years of experience building accessible, component-driven websites.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -25,35 +21,12 @@ export const metadata: Metadata = {
   },
 };
 
-const RESUME = "/media/CWhite_Resume.pdf";
-
-const links = (suffix: string) => [
-  { id: `hire-${suffix}`, children: "Hire me", href: "#hire" },
-  { id: `work-${suffix}`, children: "My work", href: "#work" },
-  { id: `contact-${suffix}`, children: "Contact", href: "#contact" },
-  { id: `resume-${suffix}`, children: "Resume", href: RESUME },
-];
-
 const Home = () => {
   return (
     <>
       <Header title={NAME} tagline={TAGLINE} links={links("header")} />
       <main>
-        <Hero
-          eyebrow="Frontend developer"
-          title="Accessible, well-built websites, from single pages to full design systems."
-          image={{
-            small: "/media/portrait-small.png",
-            large: "/media/portrait-large.png",
-            alt: "CJ White, smiling, in a dark button-up shirt",
-          }}
-        >
-          <p>
-            {DESCRIPTION} Most recently spent six years working as part of a
-            team on Bolt, the design system behind pega.com.
-          </p>
-          <Button label="Contact me" href="#contact" animate={false} />
-        </Hero>
+        <Hero {...hero} />
 
         <section id="hire">
           <Layout padding="large" paddingBottom="none">

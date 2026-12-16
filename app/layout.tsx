@@ -1,21 +1,8 @@
 import type { Metadata } from "next";
-import { Lora, Open_Sans, Roboto_Slab } from "next/font/google";
 import "@/EngineDS/main.css";
+import { fontClasses } from "@/EngineDS/_Foundations/fonts";
 import { RevealFallback } from "@/EngineDS/_Foundations/motion/RevealFallback";
 import { SmoothScroll } from "@/EngineDS/_Foundations/motion/SmoothScroll";
-
-const openSans = Open_Sans({
-  variable: "--font-open-sans",
-  subsets: ["latin"],
-});
-const robotoSlab = Roboto_Slab({
-  variable: "--font-roboto-slab",
-  subsets: ["latin"],
-});
-const lora = Lora({
-  variable: "--font-lora",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://cjwhitedev.com"),
@@ -25,10 +12,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${openSans.variable} ${robotoSlab.variable} ${lora.variable}`}
-    >
+    <html lang="en" className={fontClasses}>
       <body>
         <SmoothScroll />
         <RevealFallback />

@@ -24,6 +24,8 @@
   }
 
   .engine-navbar__list {
+    --anchor-color: currentcolor;
+
     display: none;
     margin: 0;
     padding: 0;

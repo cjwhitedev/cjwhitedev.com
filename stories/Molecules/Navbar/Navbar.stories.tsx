@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { expect, userEvent, within } from "storybook/test";
 import { Navbar } from "@/EngineDS/Molecules/Navbar/Navbar";
+import { links } from "@/app/content";
 
 const meta = {
   title: "Engine DS/Molecules/Navbar",
@@ -17,13 +18,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
-  args: {
-    links: [
-      { id: "home-navbar", children: "Home", href: "/" },
-      { id: "about-navbar", children: "About", href: "/about" },
-      { id: "contact-navbar", children: "Contact", href: "/contact" },
-    ],
-  },
+  args: { links: links("navbar") },
 };
 
 export const SmallScreen: Story = {
@@ -38,7 +33,7 @@ export const SmallScreen: Story = {
     await userEvent.click(toggle);
     await expect(toggle).toHaveAttribute("aria-expanded", "true");
     await expect(
-      within(canvasElement).getByRole("link", { name: "Home" }),
+      within(canvasElement).getByRole("link", { name: "Hire me" }),
     ).toBeVisible();
   },
 };

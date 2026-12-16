@@ -1,6 +1,6 @@
 @layer components {
   .engine-anchor {
-    color: inherit;
+    color: var(--anchor-color, var(--primary));
     text-decoration-color: inherit;
     text-decoration-thickness: 0.12rem;
 
@@ -21,6 +21,8 @@
   }
 
   .engine-anchor--reversed-underline {
+    --anchor-color: currentcolor;
+
     text-decoration: none;
 
     @media (hover: hover) and (pointer: fine) {

@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
 import { Header } from "@/EngineDS/Organisms/Header/Header";
+import { NAME, TAGLINE, links } from "@/app/content";
 
 const meta = {
   title: "Engine DS/Organisms/Header",
@@ -14,13 +15,5 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
-  args: {
-    title: "CJ White",
-    tagline: "Design systems and frontend engineering.",
-    links: [
-      { id: "work-header", children: "My work", href: "/" },
-      { id: "contact-header", children: "Contact", href: "/" },
-      { id: "resume-header", children: "Resume", href: "/" },
-    ],
-  },
+  args: { title: NAME, tagline: TAGLINE, links: links("header") },
 };

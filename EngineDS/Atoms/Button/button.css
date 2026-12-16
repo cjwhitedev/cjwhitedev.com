@@ -3,22 +3,22 @@
   .engine-button.engine-anchor {
     display: inline-block;
     cursor: pointer;
-    border: 0;
+    border: var(--stroke) solid var(--button-color, var(--primary));
     border-radius: var(--radius);
     padding: 0.75rem var(--space-lg);
     text-transform: uppercase;
     font-weight: var(--weight-bold);
     font-size: var(--text-md);
     letter-spacing: var(--tracking-caps);
-    background-color: var(--primary);
-    color: var(--bg);
+    background-color: var(--button-bg, var(--button-color, var(--primary)));
+    color: var(--button-text, var(--bg));
     font-family: inherit;
     text-decoration: none;
-    transition: transform var(--duration) var(--easing);
 
     @media (hover: hover) and (pointer: fine) {
       &:hover {
-        transform: translateY(calc(var(--space-xs) * -1));
+        background-color: var(--button-hover-bg, transparent);
+        color: var(--button-hover-text, var(--primary));
       }
     }
   }
@@ -34,20 +34,16 @@
   }
 
   .engine-button--secondary {
-    background-color: var(--secondary);
-    color: var(--fg);
+    --button-color: var(--secondary);
+    --button-text: var(--fg);
+    --button-hover-text: var(--fg);
   }
 
   .engine-button--tertiary {
-    background-color: inherit;
-    color: var(--primary);
-    outline: var(--stroke) solid var(--primary);
-    outline-offset: calc(var(--stroke) * -1);
-
-    &.engine-button--small {
-      outline: 2px solid var(--primary);
-      outline-offset: -2px;
-    }
+    --button-bg: transparent;
+    --button-text: var(--primary);
+    --button-hover-bg: var(--primary);
+    --button-hover-text: var(--bg);
   }
 
   .engine-button:focus-visible {

@@ -29,6 +29,8 @@
 
   /* Links line up across a row of cards */
   .engine-card__link {
+    --anchor-color: currentcolor;
+
     margin-block-start: auto;
     font-weight: var(--weight-bold);
   }
