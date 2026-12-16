@@ -1,0 +1,28 @@
+import { Canvas, Meta, Controls } from "@storybook/addon-docs/blocks";
+import * as HeroStories from "./Hero.stories";
+
+<Meta of={HeroStories} name="Docs" />
+
+# Hero
+
+The introduction at the top of a page. It is wider than the rest of the content,
+and the image moves below the text on small screens.
+
+<Controls />
+
+## Default Hero
+
+<Canvas of={HeroStories.Default} />
+
+## Image
+
+The image is black and white with a transparent background, and blends into the
+surface behind it. Resizing a dithered image creates moire patterns, so it needs
+two files, each dithered at its final size: 315px and 630px square.
+
+## Dark Mode
+
+The blend mode changes in dark mode, so the light dots are drawn instead of the
+dark ones.
+
+<Canvas of={HeroStories.DarkMode} />

@@ -5,7 +5,7 @@ import * as CardStories from "./Card.stories";
 
 # Card
 
-A teaser style element ment to link to more information. The card will grow to fit its wrapper.
+A short summary that links to more information. The card grows to fit its wrapper.
 
 It fades in as it scrolls into view. Set `animate` to `false` to turn that
 off. See Motion for details.
@@ -16,31 +16,6 @@ off. See Motion for details.
 
 <Canvas of={CardStories.Default} />
 
-## Linked
+## Use Case Layout Halves
 
-Pass a link through the `href` prop to render the card with a link. Note that links inside storybook demos do not work as expected.
-
-<Canvas of={CardStories.Linked} />
-
-## Use Case Layout Thirds
-
-<Canvas of={CardStories.UseCaseLayoutThirds} />
-
-## Use Case Contrast
-
-Cards default to the `contrast` theme. It picks the dark theme furthest from the
-theme around it, so a card always stands out without a hard flip to light. Each
-row below is a Layout in the theme named on its cards.
-
-- On `white` and `light`, the card becomes `dark-sec`.
-- On `dark-sec` and `dark-ter`, the card becomes `dark`.
-- On `dark`, the card becomes `dark-ter`.
-
-Pass any other theme to the `theme` prop to opt out.
-
-<Canvas of={CardStories.UseCaseContrast} />
-
-In dark mode `white` and `light` become `dark-sec` and `dark-ter`, so the cards
-step to `dark` rather than jumping to a light color.
-
-<Canvas of={CardStories.UseCaseContrastDarkMode} />
+<Canvas of={CardStories.UseCaseLayoutHalves} />

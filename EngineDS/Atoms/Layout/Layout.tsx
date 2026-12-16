@@ -1,4 +1,3 @@
-import { themeClass, type EngineTheme } from "@/EngineDS/_Foundations/themes";
 import {
   joinClasses,
   nonDefaultModifier,
@@ -23,7 +22,6 @@ export type LayoutOption = (typeof LAYOUT_OPTIONS)[number];
 export interface LayoutProps {
   children: React.ReactNode;
   layout?: LayoutOption | LayoutOption[];
-  theme?: EngineTheme | "inherit";
   gap?: "none" | "small" | "medium" | "large";
   padding?: "none" | "small" | "medium" | "large";
   paddingTop?: "inherit" | "none";
@@ -34,7 +32,6 @@ export interface LayoutProps {
 
 const DEFAULTS = {
   layout: "full",
-  theme: "white",
   gap: "medium",
   padding: "medium",
   paddingTop: "inherit",
@@ -46,7 +43,6 @@ const DEFAULTS = {
 export const Layout = ({
   children,
   layout = DEFAULTS.layout,
-  theme = DEFAULTS.theme,
   gap = DEFAULTS.gap,
   padding = DEFAULTS.padding,
   paddingTop = DEFAULTS.paddingTop,
@@ -55,11 +51,6 @@ export const Layout = ({
   valign = DEFAULTS.valign,
 }: LayoutProps) => {
   const layouts = Array.isArray(layout) ? layout : [layout];
-
-  const containerClasses = joinClasses(
-    "engine-layout__container",
-    themeClass(theme),
-  );
 
   const layoutClasses = joinClasses(
     "engine-layout",
@@ -79,7 +70,7 @@ export const Layout = ({
   );
 
   return (
-    <div className={containerClasses}>
+    <div className="engine-layout__container">
       <div className={layoutClasses}>{children}</div>
     </div>
   );

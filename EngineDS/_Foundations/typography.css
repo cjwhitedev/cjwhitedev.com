@@ -13,6 +13,7 @@ h6 {
   font-family: var(--font-heading);
   line-height: var(--leading-tight);
   margin: 0 0 0.65em;
+  text-wrap: balance;
 }
 
 h1 {
@@ -54,4 +55,25 @@ blockquote {
   margin: 1.5em 0;
   padding-inline-start: 1em;
   border-inline-start: var(--stroke) solid var(--secondary);
+}
+
+/* Small label above a heading */
+.engine-eyebrow {
+  margin: 0;
+  color: var(--primary);
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.engine-eyebrow--small {
+  color: var(--accent);
+  font-size: var(--text-sm);
+}
+
+/* Short line below a name or title */
+.engine-tagline {
+  margin: 0;
+  font-family: var(--font-accent);
 }

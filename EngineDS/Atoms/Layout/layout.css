@@ -25,8 +25,7 @@
   }
 
   .engine-layout--g-large {
-    gap: var(--space-2xl);
-    row-gap: 0;
+    gap: var(--space-xl);
   }
 
   .engine-layout--p-none {
@@ -38,7 +37,7 @@
   }
 
   .engine-layout--p-large {
-    padding: var(--space-2xl) 0;
+    padding: var(--space-xl) 0;
   }
 
   .engine-layout--pt-none {

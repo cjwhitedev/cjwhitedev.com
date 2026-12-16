@@ -1,7 +1,6 @@
 @layer tokens, base, components;
 
 @import "./_vars.css" layer(tokens);
-@import "./_Foundations/themes.css" layer(tokens);
 @import "./_Foundations/typography.css" layer(base);
 @import "./_Foundations/motion/motion.css" layer(components);
 
@@ -14,7 +13,7 @@
   /* Spacing, type and sizes are rem-based, so this scales them all */
   html {
     @media (--md) {
-      font-size: 110%;
+      font-size: 125%;
     }
   }
 

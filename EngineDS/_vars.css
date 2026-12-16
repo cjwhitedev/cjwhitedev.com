@@ -1,37 +1,23 @@
 :root {
+  color-scheme: light dark;
+
   /* color palette */
-  --dark-violet: #131014;
-  --rich-violet: #332549;
-  --discrete-amethyst: #553e7a;
-  --electric-coral: #a83135;
-  --bright-terracotta: #e9a954;
-  --discrete-mint: #aac185;
-  --luminous-amber: #f6e1c3;
-  --pale-peach: #fbf0e1;
-  --soft-graphite: #f7f7f7;
+  --dark-violet: #120e14;
+  --rich-violet: #3b2a4f;
+  --discrete-amethyst: #5b4a85;
+  --electric-coral: #a63d44;
+  --bright-terracotta: #edb16a;
+  --discrete-mint: #a8cb91;
+  --luminous-amber: #f5e4c6;
+  --pale-peach: #faf0e0;
+  --soft-graphite: #f5f7f6;
 
-  --near-black: var(--dark-violet);
-  --near-white: var(--pale-peach);
-  --white: var(--soft-graphite);
-  --dark-purple: var(--rich-violet);
+  --max-width: 1320px;
+  --max-width-wide: 1440px;
 
-  --bg: var(--white);
-  --fg: var(--near-black);
-
-  --primary: var(--discrete-amethyst);
-  --secondary: var(--bright-terracotta);
-
-  --max-width: 880px;
-
-  --font-heading: var(--font-open-sans, "Trebuchet MS", sans-serif);
-  --font-body: var(
-    --font-lora,
-    "Lora",
-    Georgia,
-    "Times New Roman",
-    Times,
-    serif
-  );
+  --font-body: var(--font-open-sans, "Open Sans", sans-serif);
+  --font-heading: var(--font-roboto-slab, "Roboto Slab", serif);
+  --font-accent: var(--font-lora, "Lora", serif);
 
   /* spacing */
   --space-xs: 0.25rem;
@@ -43,25 +29,27 @@
 
   /* type scale */
   --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
   --text-md: 1rem;
   --text-lg: 1.125rem;
   --text-xl: 1.25rem;
   --text-2xl: 1.5rem;
-  --text-3xl: 2rem;
-  --text-4xl: 2.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3.75rem;
 
   --weight-semibold: 600;
-  --weight-black: 900;
+  --weight-bold: 700;
 
   --leading-tight: 1.2;
   --leading-body: 1.5;
 
-  /* shape */
-  --radius: 1rem 1rem 0.25rem 1rem;
-  --stroke: 3px;
+  --tracking-caps: 0.05em;
 
-  --z-raised: 1;
-  --z-header: 1000;
+  /* shape */
+  --radius: 0.75rem 0 0.75rem 0.75rem;
+  --radius-lg: 1.5rem 0 1.5rem 1.5rem;
+  --stroke: 3px;
 
   --focus-offset: var(--stroke);
 
@@ -75,12 +63,32 @@
   --parallax-subtle: var(--space-md);
   --parallax-medium: var(--space-xl);
   --parallax-strong: var(--space-2xl);
-
-  --navbar-height: 3.75rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
   :root {
     --duration: 0s;
   }
+}
+
+/* Color roles, each with a light and a dark value. Repeated on the mode classes
+   because the build resolves light-dark() where it is declared */
+:root,
+.engine--mode-light,
+.engine--mode-dark {
+  --bg: light-dark(var(--pale-peach), var(--dark-violet));
+  --surface: light-dark(var(--luminous-amber), var(--rich-violet));
+  --fg: light-dark(var(--dark-violet), var(--pale-peach));
+  --primary: light-dark(var(--discrete-amethyst), var(--bright-terracotta));
+  --secondary: light-dark(var(--bright-terracotta), var(--discrete-amethyst));
+  --accent: light-dark(var(--electric-coral), var(--discrete-mint));
+}
+
+/* Force a color scheme regardless of the system setting */
+.engine--mode-light {
+  color-scheme: light;
+}
+
+.engine--mode-dark {
+  color-scheme: dark;
 }

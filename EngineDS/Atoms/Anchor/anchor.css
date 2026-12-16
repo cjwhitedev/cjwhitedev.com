@@ -1,6 +1,6 @@
 @layer components {
   .engine-anchor {
-    color: var(--primary);
+    color: inherit;
     text-decoration-color: inherit;
     text-decoration-thickness: 0.12rem;
 
@@ -9,7 +9,7 @@
     }
 
     &:focus-visible {
-      outline: var(--stroke) solid var(--primary);
+      outline: var(--stroke) solid currentcolor;
       outline-offset: var(--focus-offset);
     }
 

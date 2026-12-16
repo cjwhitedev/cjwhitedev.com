@@ -21,6 +21,8 @@
 .fnd-panel {
   padding: 1.5rem;
   border-radius: var(--radius);
+  background-color: var(--bg);
+  color: var(--fg);
   display: grid;
   gap: 1rem;
   align-content: start;

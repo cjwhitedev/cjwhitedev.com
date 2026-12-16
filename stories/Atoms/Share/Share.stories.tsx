@@ -96,20 +96,3 @@ export const Alignments: Story = {
     </>
   ),
 };
-
-const themes = ["white", "light", "dark", "dark-sec", "dark-ter"] as const;
-
-export const Themes: Story = {
-  args: Default.args,
-  render: (args) => (
-    <>
-      {themes.map((theme) => (
-        <Layout key={theme} theme={theme}>
-          <LayoutItem>
-            <Share {...args} text={theme} />
-          </LayoutItem>
-        </Layout>
-      ))}
-    </>
-  ),
-};

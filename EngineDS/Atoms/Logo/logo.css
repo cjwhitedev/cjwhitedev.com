@@ -1,16 +1,12 @@
 @layer components {
   .engine-logo {
     display: block;
-    width: 12.5rem;
+    width: 6rem;
     height: auto;
-    color: inherit;
-  }
+    color: var(--bright-terracotta);
 
-  .engine-logo--primary {
-    color: var(--primary);
-  }
-
-  .engine-logo--secondary {
-    color: var(--secondary);
+    @media (--sm) {
+      width: 12rem;
+    }
   }
 }

@@ -1,0 +1,53 @@
+@layer components {
+  .engine-hero {
+    box-sizing: border-box;
+    display: grid;
+    width: calc(100% - var(--space-md) * 2);
+    max-width: var(--max-width-wide);
+    margin: var(--space-md) auto;
+    border: var(--stroke) solid currentcolor;
+    border-radius: var(--radius-lg);
+    background-color: var(--surface);
+    overflow: hidden;
+
+    @media (--sm) {
+      grid-template-columns: 1fr auto;
+      padding-inline: calc(var(--space-xl) - var(--stroke));
+      gap: var(--space-xl);
+    }
+  }
+
+  .engine-hero__content {
+    padding: var(--space-lg) var(--space-md);
+
+    @media (--sm) {
+      align-self: center;
+      padding: var(--space-xl) 0;
+    }
+  }
+
+  .engine-hero__picture {
+    place-self: end center;
+    padding-block-start: var(--space-xl);
+  }
+
+  /* Never resized: scaling a dithered image creates moire patterns */
+  .engine-hero__image {
+    display: block;
+    image-rendering: pixelated;
+    mix-blend-mode: multiply;
+    filter: opacity(90%);
+
+    .engine--mode-dark & {
+      mix-blend-mode: difference;
+      filter: sepia() saturate(200%);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(.engine--mode-light) & {
+        mix-blend-mode: difference;
+        filter: sepia() saturate(200%);
+      }
+    }
+  }
+}

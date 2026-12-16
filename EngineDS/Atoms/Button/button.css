@@ -5,13 +5,14 @@
     cursor: pointer;
     border: 0;
     border-radius: var(--radius);
-    padding: var(--space-sm) var(--space-md);
+    padding: 0.75rem var(--space-lg);
     text-transform: uppercase;
-    font-weight: var(--weight-black);
+    font-weight: var(--weight-bold);
     font-size: var(--text-md);
+    letter-spacing: var(--tracking-caps);
     background-color: var(--primary);
     color: var(--bg);
-    font-family: var(--font-heading);
+    font-family: inherit;
     text-decoration: none;
     transition: transform var(--duration) var(--easing);
 

@@ -2,27 +2,28 @@ import { Anchor } from "@/EngineDS/Atoms/Anchor/Anchor";
 import { Layout } from "@/EngineDS/Atoms/Layout/Layout";
 import { Logo } from "@/EngineDS/Atoms/Logo/Logo";
 import { Navbar, type NavbarProps } from "@/EngineDS/Molecules/Navbar/Navbar";
-import { joinClasses } from "@/EngineDS/_Foundations/classes";
-import { themeClass, type EngineTheme } from "@/EngineDS/_Foundations/themes";
 import "./header.css";
 
 export interface HeaderProps {
+  title: string;
+  tagline: string;
   links: NavbarProps["links"];
-  theme?: EngineTheme;
 }
 
-export const Header = ({ links, theme = "dark" }: HeaderProps) => {
+export const Header = ({ title, tagline, links }: HeaderProps) => {
   return (
-    <header className={joinClasses("engine-header", themeClass(theme))}>
-      <Layout theme="inherit" padding="small">
-        <div className="engine-header__container">
-          <div className="engine-header__logo">
-            <Anchor href={`/`} aria-label="CJ White DEV home">
-              <Logo aria-hidden="true" focusable="false" />
+    <header className="engine-header">
+      <Layout gap="none">
+        <div className="engine-header__masthead">
+          <div>
+            <Anchor href="/" className="engine-header__title" reversedUnderline>
+              {title}
             </Anchor>
+            <p className="engine-tagline">{tagline}</p>
           </div>
-          <Navbar links={links} theme="inherit" />
+          <Logo aria-hidden="true" focusable="false" />
         </div>
+        <Navbar links={links} />
       </Layout>
     </header>
   );

@@ -1,20 +1,30 @@
 @layer components {
   .engine-header {
-    position: sticky;
-    top: 0;
-    z-index: var(--z-header);
-    height: var(--header-height);
-    --header-height: calc(var(--navbar-height) + var(--space-md));
+    padding-block-start: var(--space-md);
+  }
 
-    .engine-navbar__nav {
-      inset-block-start: var(--header-height);
+  .engine-header__masthead {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: var(--space-lg);
+    margin-block-end: var(--space-sm);
+    padding-block-end: var(--space-md);
+    border-block-end: var(--stroke) solid currentcolor;
+
+    .engine-logo {
+      flex-shrink: 0;
     }
   }
 
-  .engine-header__container {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  .engine-header__title {
+    font-family: var(--font-heading);
+    font-size: var(--text-4xl);
+    font-weight: var(--weight-bold);
+    line-height: var(--leading-tight);
+
+    @media (--sm) {
+      font-size: var(--text-5xl);
+    }
   }
 }

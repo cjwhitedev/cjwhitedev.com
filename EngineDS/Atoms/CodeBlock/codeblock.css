@@ -6,8 +6,8 @@
   }
 
   .engine-codeblock__pre {
-    background-color: var(--near-black);
-    color: var(--near-white);
+    background-color: var(--surface);
+    color: var(--fg);
     padding: var(--space-md);
     border-radius: var(--radius);
     font-family: monospace;

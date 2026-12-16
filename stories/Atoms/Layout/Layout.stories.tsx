@@ -2,7 +2,6 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
 import { Layout, LayoutItem } from "@/EngineDS/Atoms/Layout/Layout";
 
-import { Anchor } from "@/EngineDS/Atoms/Anchor/Anchor";
 import { Card } from "@/EngineDS/Molecules/Card/Card";
 
 const meta = {
@@ -14,10 +13,6 @@ const meta = {
   argTypes: {
     layout: {
       description: "Options for displaying content in columns.",
-    },
-    theme: {
-      description:
-        "Sets specified colorways for the layout and content within.",
     },
     gap: {
       description: "The space between columns.",
@@ -72,62 +67,23 @@ export const LayoutThirds: Story = {
   },
 };
 
-const themes = ["white", "light", "dark", "dark-sec", "dark-ter"] as const;
-
-export const Themes: Story = {
-  args: {
-    layout: "halves-from-small",
-    children: (
-      <>
-        <LayoutItem>
-          <p>Layout Item 1.</p>
-        </LayoutItem>
-        <LayoutItem>
-          <p>
-            Layout Item 2 with a <Anchor href="/">link</Anchor>.
-          </p>
-        </LayoutItem>
-      </>
-    ),
-  },
-  render: (args) => (
-    <>
-      {themes.map((theme) => (
-        <Layout key={theme} {...args} theme={theme} />
-      ))}
-    </>
-  ),
-};
-
 export const UseCaseCards: Story = {
   args: {
     layout: "thirds-from-small",
     children: (
       <>
         <LayoutItem>
-          <Card
-            teasersrc="/media/placeholder.jpg"
-            teaseralt="Placeholder image"
-          >
-            <h3>Card Title 1</h3>
+          <Card title="Card title 1" href="/" linkLabel="Visit page 1">
             <p>Card description goes here.</p>
           </Card>
         </LayoutItem>
         <LayoutItem>
-          <Card
-            teasersrc="/media/placeholder.jpg"
-            teaseralt="Placeholder image"
-          >
-            <h3>Card Title 1</h3>
+          <Card title="Card title 2" href="/" linkLabel="Visit page 2">
             <p>Card description goes here.</p>
           </Card>
         </LayoutItem>
         <LayoutItem>
-          <Card
-            teasersrc="/media/placeholder.jpg"
-            teaseralt="Placeholder image"
-          >
-            <h3>Card Title 1</h3>
+          <Card title="Card title 3" href="/" linkLabel="Visit page 3">
             <p>A slightly longer card description goes here.</p>
           </Card>
         </LayoutItem>
