@@ -6,7 +6,8 @@ export interface CodeBlockProps {
 
 export const CodeBlock = ({ code }: CodeBlockProps) => {
   return (
-    <pre className="engine-codeblock">
+    // Focusable, so long lines can be scrolled with a keyboard
+    <pre className="engine-codeblock" tabIndex={0}>
       <code>{code}</code>
     </pre>
   );

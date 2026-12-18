@@ -1,0 +1,21 @@
+@layer components {
+  .engine-figure {
+    margin: 0;
+  }
+
+  .engine-figure__media {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    height: auto;
+
+    /* Not currentcolor: next/image makes that transparent */
+    border: var(--stroke) solid var(--fg);
+    border-radius: var(--radius);
+  }
+
+  .engine-figure__caption {
+    margin-block-start: var(--space-sm);
+    font-size: var(--text-sm);
+  }
+}

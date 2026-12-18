@@ -6,14 +6,13 @@ import type { HeroProps } from "@/EngineDS/Organisms/Hero/Hero";
 export const NAME = "CJ White";
 export const TAGLINE =
   "Design systems, accessible components, and the docs that hold them together.";
-export const DESCRIPTION =
-  "Principal frontend developer with 10+ years of experience, including six on the design system behind pega.com. Remote or hybrid near Boston.";
 export const RESUME = "/media/CWhite_Resume.pdf";
 
+// Start with a slash, so they lead back to the home page from any other page
 export const links = (suffix: string) => [
-  { id: `work-${suffix}`, children: "My work", href: "#work" },
-  { id: `hire-${suffix}`, children: "Hire me", href: "#hire" },
-  { id: `contact-${suffix}`, children: "Contact", href: "#contact" },
+  { id: `work-${suffix}`, children: "My work", href: "/#work" },
+  { id: `hire-${suffix}`, children: "Hire me", href: "/#hire" },
+  { id: `contact-${suffix}`, children: "Contact", href: "/#contact" },
   { id: `resume-${suffix}`, children: "Résumé", href: RESUME },
 ];
 

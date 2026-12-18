@@ -42,10 +42,11 @@ h6 {
 
 p,
 li,
-blockquote {
+blockquote,
+figcaption {
   font-family: var(--font-body);
   line-height: var(--leading-body);
-  max-width: 65ch;
+  max-width: var(--max-width-text);
 }
 
 p {

@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
 import { Header } from "@/EngineDS/Organisms/Header/Header";
-import { NAME, TAGLINE, links } from "@/app/content";
+import { NAME, TAGLINE, links } from "@/app/shared-content";
 
 const meta = {
   title: "Engine DS/Organisms/Header",

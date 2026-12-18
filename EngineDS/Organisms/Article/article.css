@@ -1,0 +1,16 @@
+@layer components {
+  .engine-article {
+    max-width: var(--max-width-text);
+    margin: 0 auto;
+    padding: var(--space-xl) var(--space-md);
+
+    > h2 {
+      margin-block-start: var(--space-xl);
+    }
+
+    > .engine-figure,
+    > .engine-codeblock {
+      margin-block: var(--space-lg);
+    }
+  }
+}

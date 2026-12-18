@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Hero } from "@/EngineDS/Organisms/Hero/Hero";
-import { hero } from "@/app/content";
+import { hero } from "@/app/shared-content";
 
 const meta = {
   title: "Engine DS/Organisms/Hero",

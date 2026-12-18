@@ -9,7 +9,7 @@ const queries = [
 const Breakpoints = () => (
   <>
     <TokenTable tokens={queries} />
-    <TokenTable tokens={tokensMatching("max-width(?:-wide)?")} />
+    <TokenTable tokens={tokensMatching("max-width(?:-wide|-text)?")} />
   </>
 );
 

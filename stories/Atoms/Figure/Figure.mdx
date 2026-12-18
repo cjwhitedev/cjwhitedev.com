@@ -1,0 +1,21 @@
+import { Canvas, Meta, Controls } from "@storybook/addon-docs/blocks";
+import * as FigureStories from "./Figure.stories";
+
+<Meta of={FigureStories} name="Docs" />
+
+# Figure
+
+A bordered image or video with an optional caption. It fills the width of its container.
+
+<Controls />
+
+## Default Figure
+
+<Canvas of={FigureStories.Default} />
+
+## Video
+
+Plays only when someone presses play, so it suits people who prefer reduced
+motion. There is no support for captions, so use it for silent videos only.
+
+<Canvas of={FigureStories.Video} />

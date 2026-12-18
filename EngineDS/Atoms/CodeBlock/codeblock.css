@@ -5,5 +5,10 @@
     border-radius: var(--radius);
     background-color: var(--surface);
     overflow-x: auto;
+
+    &:focus-visible {
+      outline: var(--stroke) solid var(--primary);
+      outline-offset: var(--focus-offset);
+    }
   }
 }

@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { expect, userEvent, within } from "storybook/test";
 import { Navbar } from "@/EngineDS/Molecules/Navbar/Navbar";
-import { links } from "@/app/content";
+import { links } from "@/app/shared-content";
 
 const meta = {
   title: "Engine DS/Molecules/Navbar",

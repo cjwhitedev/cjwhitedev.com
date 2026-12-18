@@ -3,7 +3,7 @@
 My portfolio site, and EngineDS, the design system behind it. Built with Next.js,
 React and TypeScript, and documented in [Storybook](https://storybook.cjwhitedev.com).
 
-- `app`: the site. Shared copy and links are in `content.tsx`.
+- `app`: the site. Shared copy and links are in `shared-content.tsx`.
 - `EngineDS`: components, styles and design tokens.
 - `stories`: Storybook docs and tests.
 

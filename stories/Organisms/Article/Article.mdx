@@ -1,0 +1,15 @@
+import { Canvas, Meta, Controls } from "@storybook/addon-docs/blocks";
+import * as ArticleStories from "./Article.stories";
+
+<Meta of={ArticleStories} name="Docs" />
+
+# Article
+
+A single centered column for long-form pages, such as a case study. It spaces out
+the headings, figures and code blocks placed directly inside it.
+
+<Controls />
+
+## Default Article
+
+<Canvas of={ArticleStories.Default} />

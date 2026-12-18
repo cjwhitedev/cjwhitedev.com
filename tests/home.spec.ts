@@ -1,6 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "playwright/test";
-import { RESUME } from "@/app/content";
+import { RESUME } from "@/app/shared-content";
 
 for (const colorScheme of ["light", "dark"] as const) {
   test(`has no accessibility, layout or console errors in ${colorScheme} mode`, async ({
@@ -71,8 +71,10 @@ test("links to sections and a résumé that exist", async ({ page, request }) =>
   await page.goto("/");
 
   const hrefs = await page
-    .locator('a[href^="#"]')
-    .evaluateAll((links) => links.map((link) => link.getAttribute("href")!));
+    .locator('a[href*="#"]')
+    .evaluateAll((links) =>
+      links.map((link) => (link as HTMLAnchorElement).hash),
+    );
   expect(hrefs).not.toHaveLength(0);
   for (const href of new Set(hrefs)) {
     await expect(page.locator(href)).toBeAttached();

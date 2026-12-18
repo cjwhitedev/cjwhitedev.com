@@ -9,7 +9,7 @@ export type AnchorProps = ComponentProps<typeof Link> & {
 
 // Files are not routes, and next/link does not move focus for links within a page
 const isPlainLink = (href: AnchorProps["href"]): href is string =>
-  typeof href === "string" && /^(#|\/.*\.\w+$)/.test(href);
+  typeof href === "string" && /^(\/?#|\/.*\.\w+$)/.test(href);
 
 export const Anchor = ({
   href,
