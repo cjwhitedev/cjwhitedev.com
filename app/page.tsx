@@ -35,8 +35,8 @@ const Home = () => {
           <Card
             eyebrow="Pegasystems, 2020 to 2026"
             title="Bolt Design System"
-            href="https://boltds.pega.com"
-            linkLabel="Visit the Bolt Storybook"
+            href="/case-studies/bolt-broadcast"
+            linkLabel="Read the Broadcast case study"
           >
             <p>
               One component library behind pega.com and its related sites, about
