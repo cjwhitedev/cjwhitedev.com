@@ -67,7 +67,7 @@ test("shows links in a row when the screen widens with the menu open", async ({
   expect(new Set(tops).size).toBe(1);
 });
 
-test("links to sections and a resume that exist", async ({ page, request }) => {
+test("links to sections and a résumé that exist", async ({ page, request }) => {
   await page.goto("/");
 
   const hrefs = await page

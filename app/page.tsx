@@ -44,10 +44,10 @@ const Home = () => {
               linkLabel="Visit the Bolt Storybook"
             >
               <p>
-                The design system behind pega.com and several related Pega
-                sites. I owned its documentation across roughly 64 components in
-                Twig and React, wrote components, and reviewed contributions for
-                accessibility and code standards.
+                One component library behind pega.com and its related sites,
+                about 64 components in all. I helped move it from Twig and Web
+                Components to React, led the front-end work on a full site
+                rebrand, and kept pushing for accessibility.
               </p>
             </Card>
             <Card
@@ -57,34 +57,26 @@ const Home = () => {
               linkLabel="Visit the EngineDS Storybook"
             >
               <p>
-                The design system behind this site, built with Next.js, React
-                and TypeScript, and documented and tested in Storybook.
+                The design system behind this site: 11 React and TypeScript
+                components, with design tokens, documentation and accessibility
+                checks in Storybook.
               </p>
             </Card>
           </Layout>
         </section>
 
         <section id="hire">
-          <Layout layout="halves-from-small" gap="large" padding="large">
-            <LayoutItem fullWidth>
+          <Layout padding="large">
+            <LayoutItem>
               <p className="engine-eyebrow">Open to work</p>
               <h2>Work with me</h2>
-            </LayoutItem>
-            <LayoutItem>
-              <h3>Principal, lead, or senior-level roles</h3>
               <p>
-                I am looking for full-time employment as a frontend developer,
-                either remote or hybrid in the Greater Boston area.
+                I’m looking for a full-time principal, lead or senior frontend
+                role, remote or hybrid near Boston or Providence. Design
+                systems, component libraries and accessibility are where I do my
+                best work.
               </p>
-              <Button label="View my resume" href={RESUME} />
-            </LayoutItem>
-            <LayoutItem>
-              <h3>Web development services</h3>
-              <p>
-                Need a website for your small business? I take on select
-                freelance projects.
-              </p>
-              <Button label="Contact me" href="#contact" />
+              <Button label="View my résumé" href={RESUME} />
             </LayoutItem>
           </Layout>
         </section>

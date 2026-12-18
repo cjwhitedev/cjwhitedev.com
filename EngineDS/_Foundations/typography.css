@@ -45,6 +45,7 @@ li,
 blockquote {
   font-family: var(--font-body);
   line-height: var(--leading-body);
+  max-width: 65ch;
 }
 
 p {
